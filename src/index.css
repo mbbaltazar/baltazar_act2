@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --on-surface: #131c27;
+  --background: #f8f9ff;
+  --primary: #30628a;
+  --primary-container: #a2d2ff;
+  --on-primary-container: #275b82;
+  --on-surface-variant: #41474e;
+  --outline-variant: #c1c7cf;
+  --surface-container-low: #eff4ff;
+  --surface-container-lowest: #ffffff;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+  --primary-fixed: #cde5ff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background);
+  color: var(--on-surface);
+  min-height: 100vh;
+}
+
+.hero-gradient { 
+  background: linear-gradient(135deg, #f8f9ff 0%, #e5eefe 100%); 
+}
+
+.soft-blue-shadow { 
+  box-shadow: 0 12px 32px rgba(162, 210, 255, 0.25); 
+}
+
+.form-input {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--outline-variant);
+  background: white;
+  font-size: 0.9rem;
+}
+
+.form-input:focus {
+  outline: 2px solid var(--primary-container);
+  border-color: var(--primary);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+/* Base Tailwind-mimic classes for single-file use */
+.max-w-7xl { max-width: 1280px; margin: 0 auto; }
+.flex { display: flex; }
+.grid { display: grid; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-6 { gap: 1.5rem; }
